@@ -1,0 +1,13 @@
+# Local Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded dataset and generated data
+/data/
+
+# Model weights and training checkpoints
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
