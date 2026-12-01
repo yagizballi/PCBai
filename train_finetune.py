@@ -10,10 +10,10 @@ from pcb_dataset import PCBDataset
 
 
 PROJECT_DIR = Path(__file__).resolve().parent
-BASELINE_PATH = PROJECT_DIR / "checkpoints" / "pcb_resnet18_epoch02.pt"
-CHECKPOINT_DIR = PROJECT_DIR / "checkpoints" / "finetune_layer4"
-RESULTS_DIR = PROJECT_DIR / "results" / "finetune_layer4"
-FINAL_EPOCH = 5
+BASELINE_PATH = PROJECT_DIR / "checkpoints" / "finetune_layer4" /"pcb_resnet18_epoch05.pt"
+CHECKPOINT_DIR = PROJECT_DIR / "checkpoints" / "finetune_layer4_afterepoch5"
+RESULTS_DIR = PROJECT_DIR / "results" / "finetune_layer4_afterepoch5"
+FINAL_EPOCH = 10
 THRESHOLD = 0.50
 
 

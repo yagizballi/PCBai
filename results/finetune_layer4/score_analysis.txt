@@ -1,6 +1,6 @@
-Checkpoint: checkpoints\finetune_layer4\pcb_resnet18_epoch05.pt
-Validation ROC-AUC: 0.850
+Checkpoint: checkpoints\pcb_resnet18_epoch05.pt
+Validation ROC-AUC: 0.889
 
    Threshold    Caught   False alarms   Balanced accuracy
-    0.500000     14/15        130/150               53.3%
-    0.830829     10/15          2/150               82.7%
+    0.500000     15/15        147/150               51.0%
+    0.766780     11/15          6/150               84.7%

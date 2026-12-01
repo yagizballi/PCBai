@@ -14,7 +14,7 @@ from pcb_dataset import PCBDataset
 def main():
     project_dir = Path(__file__).resolve().parent
     checkpoint_path = (
-        project_dir / "checkpoints" / "finetune_layer4" / "pcb_resnet18_epoch05.pt"
+        project_dir / "checkpoints" / "finetune_layer4_afterepoch5" / "pcb_resnet18_best.pt"
     )
     device = torch.device("cuda:0")
 
@@ -52,6 +52,7 @@ def main():
 
     lines = [
         f"Checkpoint: {checkpoint_path.relative_to(project_dir)}",
+        f"Selected epoch: {checkpoint['epoch']}",
         f"Validation ROC-AUC: {roc_auc_score(labels, scores):.3f}",
         "",
         f"{'Threshold':>12}  {'Caught':>8}  {'False alarms':>13}  {'Balanced accuracy':>18}",
@@ -73,7 +74,10 @@ def main():
     report = "\n".join(lines)
     print(report)
 
-    output_path = project_dir / "results" / "finetune_layer4" / "score_analysis.txt"
+    output_path = (
+        project_dir / "results" / "finetune_layer4_afterepoch5"
+        / f"score_analysis_epoch{checkpoint['epoch']:02d}.txt"
+    )
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(report + "\n", encoding="utf-8")
 
