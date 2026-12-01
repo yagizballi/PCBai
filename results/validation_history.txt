@@ -1,0 +1,42 @@
+Validation run: 2026-12-01T04:25:40+02:00
+Checkpoint: pcb_resnet18_epoch01.pt | Epoch: 1
+Evaluating 165 validation PCBs | Threshold: 0.50
+
+Defective PCBs detected: 0/15
+Defective PCBs missed:   15/15
+Healthy PCBs flagged:    0/150
+Healthy PCBs passed:     150/150
+
+Accuracy:        90.9%
+Validation loss: 0.3033
+
+Threshold   Defects caught     False alarms
+     0.50           0/15             0/150 
+     0.30           0/15             0/150 
+     0.20           0/15             0/150 
+     0.10          15/15           128/150 
+     0.05          15/15           150/150 
+
+Validation run: 2026-12-01T04:27:39+02:00
+Checkpoint: pcb_resnet18_epoch02.pt | Epoch: 2
+Evaluating 165 validation PCBs | Threshold: 0.50
+
+Defective PCBs detected: 0/15
+Defective PCBs missed:   15/15
+Healthy PCBs flagged:    0/150
+Healthy PCBs passed:     150/150
+
+Accuracy:        90.9%
+Validation loss: 0.3781
+
+Threshold   Defects caught     False alarms
+     0.50           0/15             0/150 
+     0.30           0/15             0/150 
+     0.20          15/15           150/150 
+     0.10          15/15           150/150 
+     0.05          15/15           150/150 
+
+Epoch 02 | Val loss: 0.3781 | Defects caught: 0/15 | False alarms: 0/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 03 | Val loss: 1.4504 | Defects caught: 15/15 | False alarms: 150/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 04 | Val loss: 0.3009 | Defects caught: 0/15 | False alarms: 0/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 05 | Val loss: 0.9658 | Defects caught: 15/15 | False alarms: 147/150 | Balanced accuracy: 51.0% | Threshold: 0.50

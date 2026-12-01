@@ -1,0 +1,12 @@
+Checkpoint: checkpoints/finetune_layer4/pcb_resnet18_epoch05.pt
+Test PCBs: 165 | Threshold: 0.830829
+
+Defective PCBs detected: 12/15
+Defective PCBs missed:   3/15
+Healthy PCBs flagged:    2/150
+Healthy PCBs passed:     148/150
+
+Defect recall:     80.0%
+Specificity:       98.7%
+Balanced accuracy: 89.3%
+Accuracy:          97.0%

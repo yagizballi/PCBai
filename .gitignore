@@ -1,13 +1,21 @@
 # Local Python environment
-.venv/
-__pycache__/
-*.pyc
+/.venv/
 
-# Downloaded dataset and generated data
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+
+# Downloaded VisA dataset and generated splits
 /data/
 
-# Model weights and training checkpoints
+# Trained model weights and checkpoints
 /checkpoints/
 *.pt
 *.pth
 *.ckpt
+
+# Local editor and operating system files
+/.vscode/
+Thumbs.db
+.DS_Store

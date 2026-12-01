@@ -1,0 +1,4 @@
+Epoch 02 | Val loss: 0.3781 | Defects caught: 0/15 | False alarms: 0/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 03 | Val loss: 1.0805 | Defects caught: 15/15 | False alarms: 150/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 04 | Val loss: 0.3288 | Defects caught: 0/15 | False alarms: 0/150 | Balanced accuracy: 50.0% | Threshold: 0.50
+Epoch 05 | Val loss: 0.9542 | Defects caught: 14/15 | False alarms: 130/150 | Balanced accuracy: 53.3% | Threshold: 0.50
