@@ -4,11 +4,15 @@ __pycache__/
 *.py[cod]
 /.pytest_cache/
 
-# Dataset and generated files
+# Dataset: keep only the split CSV
 /data/*
 !/data/processed/
 /data/processed/*
 !/data/processed/pcb2_split.csv
+
+# Local submission folder and ZIP archives
+/PCBai/
+/*.zip
 
 # Model weights and temporary checkpoints
 *.pt
@@ -20,6 +24,9 @@ __pycache__/
 !/checkpoints/pcb_resnet18_best.pt
 !/checkpoints/finetune_layer4/pcb_resnet18_best.pt
 !/checkpoints/finetune_layer4_afterepoch5/pcb_resnet18_best.pt
+
+# Checkpoint used by test_model.py
+!/checkpoints/finetune_layer4/pcb_resnet18_epoch05.pt
 
 # Local editor and operating system files
 /.vscode/

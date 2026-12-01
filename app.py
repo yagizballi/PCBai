@@ -361,7 +361,6 @@ def record_sorting_result(filename, model_name, score, decision):
 def start_sorting(filename, model_name, score, decision):
     global sorting_job
 
-    # Yeni bir inceleme başlatılırsa önceki animasyonun zamanlayıcısını kapat.
     if sorting_job is not None:
         root.after_cancel(sorting_job)
         sorting_job = None

@@ -79,7 +79,7 @@ def main():
     report(f"Validation loss: {total_loss / total_count:.4f}")
 
     report()
-    report(f"{'Threshold':>9}  {'Defects caught':>15}  {'False alarms':>15}") #Caught for missed defective PCBs, False alarms for wrong flagged healthy PCBs
+    report(f"{'Threshold':>9}  {'Defects caught':>15}  {'False alarms':>15}") #Caught counts correctly detected defects. False alarms count healthy PCBs flagged as defective.
 
     for cutoff in (0.50, 0.30, 0.20, 0.10, 0.05):
         caught = sum(score >= cutoff for score in defect_scores)
